@@ -1,1 +1,2 @@
+no eliegble
 # airdrop
